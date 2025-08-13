@@ -13,3 +13,4 @@
 [Recycle do Archiving.docx](https://github.com/user-attachments/files/21753769/Recycle.do.Archiving.docx)
 [DOCUMENTACAO DE JOBS CONTROL-M.docx](https://github.com/user-attachments/files/21753793/DOCUMENTACAO.DE.JOBS.CONTROL-M.docx)
 [Procedimento_Tratativa de Jobs de Expurgo (1).docx](https://github.com/user-attachments/files/21753812/Procedimento_Tratativa.de.Jobs.de.Expurgo.1.docx)
+[Aplicação Patch Control M - INC4829184 .pdf](https://github.com/user-attachments/files/21753948/Aplicacao.Patch.Control.M.-.INC4829184.pdf)
