@@ -14,3 +14,7 @@
 [DOCUMENTACAO DE JOBS CONTROL-M.docx](https://github.com/user-attachments/files/21753793/DOCUMENTACAO.DE.JOBS.CONTROL-M.docx)
 [Procedimento_Tratativa de Jobs de Expurgo (1).docx](https://github.com/user-attachments/files/21753812/Procedimento_Tratativa.de.Jobs.de.Expurgo.1.docx)
 [Aplicação Patch Control M - INC4829184 .pdf](https://github.com/user-attachments/files/21753948/Aplicacao.Patch.Control.M.-.INC4829184.pdf)
+[linux.pdf](https://github.com/user-attachments/files/21812796/linux.pdf)
+[espelhamento_facon_pj.docx](https://github.com/user-attachments/files/21812800/espelhamento_facon_pj.docx)
+[descompacta aquivo.zip](https://github.com/user-attachments/files/21812803/descompacta.aquivo.zip)
+
